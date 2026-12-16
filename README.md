@@ -1,5 +1,7 @@
 # ReservLib iOS
 
+**Mobil Uygulama dersi projesi.** Kütüphanedeki grup çalışma odaları için rezervasyon ve check-in yapan yerel (native)
+SwiftUI iPhone uygulaması.
 
 Uygulama sunucu gerektirmez; veri telefonda (`Application Support/ReservLib/library.json`) tutulur. İş kuralları web
 sürümündeki `reservations/rules.py` ve `services.py` dosyalarından birebir taşındı, testleri de Swift'e çevrildi.
