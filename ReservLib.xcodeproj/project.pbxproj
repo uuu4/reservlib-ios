@@ -1,0 +1,501 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		0DD8EF08AE5A8E954849E092 /* ProfileView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B409A7966F2371FA2446C920 /* ProfileView.swift */; };
+		3D2D0208BC62AC698FFFF52D /* AppStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = C0262FDEB160281192C777D8 /* AppStore.swift */; };
+		4FE62793F8404A6D014DD0A5 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 9E2F4CDA05F50FA81A608CE9 /* Assets.xcassets */; };
+		54219212756EEFD7DCF13429 /* Theme.swift in Sources */ = {isa = PBXBuildFile; fileRef = DBFF342E1EA350454E0DE5D4 /* Theme.swift */; };
+		591640F67C0B414E2008F525 /* ReservLibApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 480856A96324D1EDE64FA783 /* ReservLibApp.swift */; };
+		7D00AA111CEE660692195855 /* StudentViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4903B7B54B8A9233C9478479 /* StudentViews.swift */; };
+		A8AD46280C4C4120A11513F9 /* LoginView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 01D3CA2A056B41DFF002BB06 /* LoginView.swift */; };
+		C79324892B9ACBDEBC92BC22 /* ReservLibUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 08195F45239084EAC8C18B49 /* ReservLibUITests.swift */; };
+		D0785CFA02CA525CCBB03068 /* StaffViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = 544C153D8C2890488C683BFC /* StaffViews.swift */; };
+		E4F4A56C0AF5984E8A4422C2 /* ReservLibCore in Frameworks */ = {isa = PBXBuildFile; productRef = 4308C8F9F34CA594CF260C31 /* ReservLibCore */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		F6A65A23EC2830E3BFC7D197 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 7103D9CD373F9C2E5DFFD1B7 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 3CAB6289ACEA30E64E09C79E;
+			remoteInfo = ReservLib;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		01D3CA2A056B41DFF002BB06 /* LoginView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LoginView.swift; sourceTree = "<group>"; };
+		08195F45239084EAC8C18B49 /* ReservLibUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReservLibUITests.swift; sourceTree = "<group>"; };
+		480856A96324D1EDE64FA783 /* ReservLibApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReservLibApp.swift; sourceTree = "<group>"; };
+		4903B7B54B8A9233C9478479 /* StudentViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StudentViews.swift; sourceTree = "<group>"; };
+		544C153D8C2890488C683BFC /* StaffViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StaffViews.swift; sourceTree = "<group>"; };
+		6B47B215293462C6C642E083 /* Core */ = {isa = PBXFileReference; lastKnownFileType = folder; name = Core; path = Core; sourceTree = SOURCE_ROOT; };
+		9E2F4CDA05F50FA81A608CE9 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		B409A7966F2371FA2446C920 /* ProfileView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProfileView.swift; sourceTree = "<group>"; };
+		BF772825AD90BEB71AE4512E /* ReservLib.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = ReservLib.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		C0262FDEB160281192C777D8 /* AppStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppStore.swift; sourceTree = "<group>"; };
+		DBFF342E1EA350454E0DE5D4 /* Theme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Theme.swift; sourceTree = "<group>"; };
+		F572BFB4CBE3DB7EB07AF99E /* ReservLibUITests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = ReservLibUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		72A0B85DEB3B7BFEAC2A1069 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				E4F4A56C0AF5984E8A4422C2 /* ReservLibCore in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		0D6286AAA5580A9830E70CE8 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				C0262FDEB160281192C777D8 /* AppStore.swift */,
+				480856A96324D1EDE64FA783 /* ReservLibApp.swift */,
+				DBFF342E1EA350454E0DE5D4 /* Theme.swift */,
+				5F89E86A94BFEE38B06841D8 /* Resources */,
+				CF9E91D0834E4A5E0FFB2A4D /* Views */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		4D4FBAD649E8B16605F2EA7B = {
+			isa = PBXGroup;
+			children = (
+				0D6286AAA5580A9830E70CE8 /* App */,
+				7CDCC9AE2138633B1D44F9EF /* Packages */,
+				B5426A44433FBD349B69D367 /* UITests */,
+				62115F575277AF49ADC0B373 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		5F89E86A94BFEE38B06841D8 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				9E2F4CDA05F50FA81A608CE9 /* Assets.xcassets */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		62115F575277AF49ADC0B373 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				BF772825AD90BEB71AE4512E /* ReservLib.app */,
+				F572BFB4CBE3DB7EB07AF99E /* ReservLibUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		7CDCC9AE2138633B1D44F9EF /* Packages */ = {
+			isa = PBXGroup;
+			children = (
+				6B47B215293462C6C642E083 /* Core */,
+			);
+			name = Packages;
+			sourceTree = "<group>";
+		};
+		B5426A44433FBD349B69D367 /* UITests */ = {
+			isa = PBXGroup;
+			children = (
+				08195F45239084EAC8C18B49 /* ReservLibUITests.swift */,
+			);
+			path = UITests;
+			sourceTree = "<group>";
+		};
+		CF9E91D0834E4A5E0FFB2A4D /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				01D3CA2A056B41DFF002BB06 /* LoginView.swift */,
+				B409A7966F2371FA2446C920 /* ProfileView.swift */,
+				544C153D8C2890488C683BFC /* StaffViews.swift */,
+				4903B7B54B8A9233C9478479 /* StudentViews.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		3CAB6289ACEA30E64E09C79E /* ReservLib */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 95D165D5C981F12DD4D6EF33 /* Build configuration list for PBXNativeTarget "ReservLib" */;
+			buildPhases = (
+				8BE27D1C65217EB97B2800B0 /* Sources */,
+				091A86A91F1AA0703C8C1FE6 /* Resources */,
+				72A0B85DEB3B7BFEAC2A1069 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = ReservLib;
+			packageProductDependencies = (
+				4308C8F9F34CA594CF260C31 /* ReservLibCore */,
+			);
+			productName = ReservLib;
+			productReference = BF772825AD90BEB71AE4512E /* ReservLib.app */;
+			productType = "com.apple.product-type.application";
+		};
+		98BCB2AFA1ACD277300DEFDE /* ReservLibUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A356E72EEF62BFEED0437AC0 /* Build configuration list for PBXNativeTarget "ReservLibUITests" */;
+			buildPhases = (
+				CC5103BA73B527E58B38F8D8 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				FEFA99C8CA1C21A4B1BFEBC3 /* PBXTargetDependency */,
+			);
+			name = ReservLibUITests;
+			packageProductDependencies = (
+			);
+			productName = ReservLibUITests;
+			productReference = F572BFB4CBE3DB7EB07AF99E /* ReservLibUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		7103D9CD373F9C2E5DFFD1B7 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					3CAB6289ACEA30E64E09C79E = {
+						ProvisioningStyle = Automatic;
+					};
+					98BCB2AFA1ACD277300DEFDE = {
+						TestTargetID = 3CAB6289ACEA30E64E09C79E;
+					};
+				};
+			};
+			buildConfigurationList = 13B5E08CE5955BC249EBCCF5 /* Build configuration list for PBXProject "ReservLib" */;
+			developmentRegion = tr;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				tr,
+			);
+			mainGroup = 4D4FBAD649E8B16605F2EA7B;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				2A09C657CEAEB2BA93FB2D7F /* XCLocalSwiftPackageReference "Core" */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 62115F575277AF49ADC0B373 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				3CAB6289ACEA30E64E09C79E /* ReservLib */,
+				98BCB2AFA1ACD277300DEFDE /* ReservLibUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		091A86A91F1AA0703C8C1FE6 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				4FE62793F8404A6D014DD0A5 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		8BE27D1C65217EB97B2800B0 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				3D2D0208BC62AC698FFFF52D /* AppStore.swift in Sources */,
+				A8AD46280C4C4120A11513F9 /* LoginView.swift in Sources */,
+				0DD8EF08AE5A8E954849E092 /* ProfileView.swift in Sources */,
+				591640F67C0B414E2008F525 /* ReservLibApp.swift in Sources */,
+				D0785CFA02CA525CCBB03068 /* StaffViews.swift in Sources */,
+				7D00AA111CEE660692195855 /* StudentViews.swift in Sources */,
+				54219212756EEFD7DCF13429 /* Theme.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		CC5103BA73B527E58B38F8D8 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				C79324892B9ACBDEBC92BC22 /* ReservLibUITests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		FEFA99C8CA1C21A4B1BFEBC3 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 3CAB6289ACEA30E64E09C79E /* ReservLib */;
+			targetProxy = F6A65A23EC2830E3BFC7D197 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		1C8309DA4DE7DD0D5BB67921 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CODE_SIGN_STYLE = Automatic;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDevelopmentRegion = tr;
+				INFOPLIST_KEY_CFBundleDisplayName = ReservLib;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = UIInterfaceOrientationPortrait;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.aliemreaydin.reservlib;
+				PRODUCT_NAME = ReservLib;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		3C0B1144EADC81D3ED0E98D7 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		43B7C9127F37BFCAE9DE2104 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.aliemreaydin.reservlib.uitests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = ReservLib;
+			};
+			name = Debug;
+		};
+		755BA25710B8CD6C01ADA842 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		D206C1BE763093262A892D1C /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CODE_SIGN_STYLE = Automatic;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDevelopmentRegion = tr;
+				INFOPLIST_KEY_CFBundleDisplayName = ReservLib;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = UIInterfaceOrientationPortrait;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.aliemreaydin.reservlib;
+				PRODUCT_NAME = ReservLib;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		F18A51E72038F18563B80934 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.aliemreaydin.reservlib.uitests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = ReservLib;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		13B5E08CE5955BC249EBCCF5 /* Build configuration list for PBXProject "ReservLib" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				755BA25710B8CD6C01ADA842 /* Debug */,
+				3C0B1144EADC81D3ED0E98D7 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		95D165D5C981F12DD4D6EF33 /* Build configuration list for PBXNativeTarget "ReservLib" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				1C8309DA4DE7DD0D5BB67921 /* Debug */,
+				D206C1BE763093262A892D1C /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		A356E72EEF62BFEED0437AC0 /* Build configuration list for PBXNativeTarget "ReservLibUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				43B7C9127F37BFCAE9DE2104 /* Debug */,
+				F18A51E72038F18563B80934 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCLocalSwiftPackageReference section */
+		2A09C657CEAEB2BA93FB2D7F /* XCLocalSwiftPackageReference "Core" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = Core;
+		};
+/* End XCLocalSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		4308C8F9F34CA594CF260C31 /* ReservLibCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = ReservLibCore;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = 7103D9CD373F9C2E5DFFD1B7 /* Project object */;
+}
