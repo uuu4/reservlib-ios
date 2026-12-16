@@ -1,7 +1,5 @@
 # ReservLib iOS
 
-[ReservLib](https://github.com/selimgencc/BIL403-Grup10) (BIL403, Grup 10) web uygulamasının yerel SwiftUI iPhone sürümü:
-kütüphanedeki grup çalışma odaları için rezervasyon ve check-in. Ürün listesindeki **US-14 mobil uygulama** maddesine karşılık gelir.
 
 Uygulama sunucu gerektirmez; veri telefonda (`Application Support/ReservLib/library.json`) tutulur. İş kuralları web
 sürümündeki `reservations/rules.py` ve `services.py` dosyalarından birebir taşındı, testleri de Swift'e çevrildi.
