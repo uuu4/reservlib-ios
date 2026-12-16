@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<title>ReservLib iOS · Teknik Rapor</title>
+<style>
+@page { size: A4; margin: 18mm 17mm 18mm 17mm; }
+* { box-sizing: border-box; }
+body { font-family: -apple-system, "SF Pro Text", "Helvetica Neue", sans-serif; color: #1c2541; font-size: 10.6pt; line-height: 1.55; margin: 0; }
+h1, h2, h3 { font-family: "New York", "Iowan Old Style", Georgia, serif; line-height: 1.2; }
+h1 { font-size: 30pt; margin: 0 0 6pt; letter-spacing: -.3pt; }
+h2 { font-size: 16pt; margin: 22pt 0 8pt; padding-top: 6pt; border-top: 1.5pt solid #e4dccb; break-after: avoid; }
+h2 .n { color: #0f766e; margin-right: 6pt; }
+h3 { font-size: 12.5pt; margin: 14pt 0 4pt; break-after: avoid; }
+p { margin: 0 0 7pt; }
+code { font-family: "SF Mono", Menlo, monospace; font-size: 9.2pt; background: #f3eee3; padding: 0 3pt; border-radius: 3pt; }
+table { width: 100%; border-collapse: collapse; margin: 6pt 0 10pt; font-size: 9.6pt; break-inside: avoid; }
+th { text-align: left; background: #1c2541; color: #fff; font-weight: 600; padding: 5pt 7pt; }
+td { padding: 5pt 7pt; border-bottom: 1pt solid #e4dccb; vertical-align: top; }
+tr:nth-child(even) td { background: #faf7f0; }
+ul { margin: 0 0 8pt; padding-left: 15pt; }
+li { margin: 2pt 0; }
+.cover { height: 250mm; display: flex; flex-direction: column; justify-content: space-between; break-after: page; }
+.eyebrow { font-size: 10pt; font-weight: 700; letter-spacing: 2pt; text-transform: uppercase; color: #0f766e; }
+.lead { font-size: 13pt; color: #3a4566; max-width: 150mm; }
+.spines { display: flex; gap: 5pt; align-items: flex-end; border-bottom: 3.5pt solid #1c2541; width: max-content; padding: 0 5pt; margin-bottom: 22pt; }
+.spines i { display: block; width: 14pt; border-radius: 3pt 3pt 0 0; }
+.meta td { border: 0; padding: 2pt 12pt 2pt 0; background: none !important; font-size: 10.5pt; }
+.meta td:first-child { color: #5d6478; width: 42mm; }
+.kpis { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8pt; margin: 10pt 0; }
+.kpi { border: 1pt solid #e4dccb; border-radius: 8pt; padding: 9pt 10pt; background: #fff; }
+.kpi b { display: block; font: 700 20pt "New York", Georgia, serif; }
+.kpi span { font-size: 8.8pt; color: #5d6478; }
+figure { margin: 8pt 0 12pt; break-inside: avoid; }
+figure img { width: 100%; border: 1pt solid #e4dccb; border-radius: 6pt; }
+figcaption { font-size: 8.8pt; color: #5d6478; margin-top: 4pt; }
+.shots { display: grid; grid-template-columns: repeat(4, 1fr); gap: 7pt; }
+.shots img { width: 100%; border-radius: 9pt; border: 1pt solid #e4dccb; }
+.note { background: #fdf0d3; border-left: 3pt solid #f4a926; padding: 7pt 10pt; border-radius: 4pt; margin: 8pt 0; font-size: 9.8pt; }
+.step { display: grid; grid-template-columns: 22pt 1fr; gap: 6pt; margin: 5pt 0; break-inside: avoid; }
+.step .k { width: 20pt; height: 20pt; border-radius: 50%; background: #1c2541; color: #fff; font-weight: 700; font-size: 9.5pt; display: flex; align-items: center; justify-content: center; }
+.pb { break-before: page; }
+</style>
+</head>
+<body>
+
+<section class="cover">
+  <div>
+    <div class="spines"><i style="height:30pt;background:#0f766e"></i><i style="height:40pt;background:#e85d4a"></i><i style="height:26pt;background:#f4a926"></i><i style="height:44pt;background:#3d5a98"></i><i style="height:34pt;background:#7b4fa0"></i></div>
+    <div class="eyebrow">BIL403 · Grup 10 · Teknik rapor</div>
+    <h1>ReservLib iOS</h1>
+    <p class="lead">Kütüphane grup çalışma odaları için rezervasyon ve check-in sisteminin yerel (native) iPhone uygulaması. Web sürümünün iş kuralları Swift'e taşındı, arayüz SwiftUI ile yeniden yazıldı.</p>
+  </div>
+  <div>
+    <div class="kpis">
+      <div class="kpi"><b>46</b><span>çekirdek birim testi (XCTest), hepsi geçiyor</span></div>
+      <div class="kpi"><b>5</b><span>uçtan uca arayüz testi (XCUITest), simülatörde geçiyor</span></div>
+      <div class="kpi"><b>2</b><span>rol: öğrenci ve kütüphane görevlisi</span></div>
+      <div class="kpi"><b>0</b><span>dış bağımlılık (yalnız Apple çerçeveleri)</span></div>
+    </div>
+    <table class="meta">
+      <tr><td>Proje</td><td>ReservLib, ürün listesindeki US-14 (mobil uygulama)</td></tr>
+      <tr><td>Web sürümü</td><td>github.com/selimgencc/BIL403-Grup10 (Django)</td></tr>
+      <tr><td>iOS kaynak kodu</td><td>github.com/uuu4/reservlib-ios</td></tr>
+      <tr><td>Hedef platform</td><td>iOS 17 ve üstü, iPhone (dikey)</td></tr>
+      <tr><td>Tarih</td><td>Aralık 2026</td></tr>
+    </table>
+  </div>
+</section>
+
+<h2><span class="n">1</span>Amaç ve kapsam</h2>
+<p>ReservLib web uygulaması öğrencinin boş saatleri görmesini, rezervasyon yapmasını ve odadaki kodla check-in yapmasını; kütüphane görevlisinin odaları yönetmesini ve anlık doluluğu izlemesini sağlıyor. Ürün listesinde v1.1 için planlanan <b>US-14 mobil uygulama</b> maddesini bu çalışma karşılıyor. Hedef, web sürümüyle <b>aynı iş kurallarını</b> telefonda doğal bir arayüzle sunmaktı.</p>
+<table>
+  <tr><th style="width:16%">Kullanıcı hikâyesi</th><th>iOS'taki karşılığı</th></tr>
+  <tr><td>US-1 Hesap</td><td>Öğrenci kaydı (ad, kullanıcı adı, e-posta, öğrenci no, parola), giriş, çıkış. Görevli hesabı kayıt ekranından açılamaz.</td></tr>
+  <tr><td>US-2 Boş saatler</td><td>Oda listesi (bugün kalan boş dilim çubuğu), 8 günlük gün sekmeleri, 08.00–22.00 saat ızgarası (Boş / Dolu / Geçti).</td></tr>
+  <tr><td>US-3 Rezervasyon</td><td>Izgaradan başlangıç saati, 1–3 saat süre seçimi, "Rezerve et".</td></tr>
+  <tr><td>US-4 İptal</td><td>Başlamamış rezervasyon onay penceresiyle iptal edilir; iptal gelmeme sayılmaz.</td></tr>
+  <tr><td>US-5 Check-in</td><td>Başlangıçtan sonraki ilk 15 dakikada kalan dakikayı gösteren kutu ve oda kodu alanı.</td></tr>
+  <tr><td>US-6 Gelmeme ve kısıt</td><td>15 dakika geçince "Gelinmedi"; 30 günde 3 gelmeme 7 gün rezervasyon kısıtı getirir.</td></tr>
+  <tr><td>US-7 Oda yönetimi</td><td>Görevli oda ekler, düzenler, pasife alır (başlamamış rezervasyonlar cezasız iptal edilir) ve siler.</td></tr>
+  <tr><td>US-8 Doluluk</td><td>Özet kartları, odalar şu an, saat × oda tablosu, günlük döküm, kısıtlılar ve son 30 günün gelmeyenleri.</td></tr>
+  <tr><td>US-9 Profil</td><td>Hesap bilgileri, gelmeme sayısı ve kısıt durumu, rezervasyon özeti, parola değiştirme.</td></tr>
+</table>
+
+<h2><span class="n">2</span>Teknoloji yığını</h2>
+<table>
+  <tr><th style="width:24%">Katman</th><th style="width:30%">Teknoloji</th><th>Neden</th></tr>
+  <tr><td>Dil</td><td>Swift (Swift 6 derleyicisi, dil kipi 5)</td><td>Apple platformlarının birincil dili; tip güvenliği ve değer tipleri iş kurallarını test edilebilir kılıyor.</td></tr>
+  <tr><td>Arayüz</td><td>SwiftUI</td><td>Bildirimsel arayüz; durum değişince ekran kendiliğinden güncelleniyor. <code>NavigationStack</code>, <code>TabView</code>, <code>LazyVGrid</code>, <code>confirmationDialog</code>.</td></tr>
+  <tr><td>Durum yönetimi</td><td>Observation çerçevesi (<code>@Observable</code>)</td><td>Tek durum kaynağı (<code>AppStore</code>); yalnız okunan alanlar değişince ilgili görünüm yeniden çiziliyor.</td></tr>
+  <tr><td>İş mantığı</td><td>Swift Package (<code>ReservLibCore</code>)</td><td>Arayüzden bağımsız modül; Mac'te simülatörsüz <code>swift test</code> ile saniyeler içinde test ediliyor.</td></tr>
+  <tr><td>Kalıcı veri</td><td><code>Codable</code> + JSON, Application Support</td><td>Tek dosyada atomik yazım; iOS dosya koruması (<code>completeFileProtection</code>) ile telefon kilitliyken şifreli.</td></tr>
+  <tr><td>Parola güvenliği</td><td>CommonCrypto, PBKDF2-HMAC-SHA256</td><td>Django'nun varsayılanıyla aynı yöntem: rastgele tuz, 120.000 tur, sabit süreli karşılaştırma.</td></tr>
+  <tr><td>Test</td><td>XCTest, XCUITest</td><td>Birim testleri Django testlerinin karşılığı; arayüz testleri sabit saatle uçtan uca akışları sürüyor ve ekran görüntüsü üretiyor.</td></tr>
+  <tr><td>Proje üretimi</td><td>XcodeGen (<code>project.yml</code>)</td><td>Xcode projesi metin dosyasından üretiliyor; birleştirme (merge) çakışması çıkmıyor.</td></tr>
+  <tr><td>Geliştirme ortamı</td><td>Xcode 27, iOS Simulator, Git ve GitHub</td><td>Derleme, imzalama, cihaza kurulum ve sürüm kontrolü.</td></tr>
+</table>
+<p>Uygulamada üçüncü taraf kütüphane yok; yalnız Apple'ın kendi çerçeveleri kullanılıyor. Bu, bakım yükünü ve tedarik zinciri riskini azaltıyor.</p>
+
+<h2 class="pb"><span class="n">3</span>Mimari</h2>
+<figure><img src="workflow-tr.png" alt="Mimari ve rezervasyon yaşam döngüsü şeması"><figcaption>Şekil 1. Üstte katmanlar, altta bir rezervasyonun geçebileceği durumlar.</figcaption></figure>
+<p>Uygulama üç katmandan oluşuyor:</p>
+<ul>
+  <li><b>ReservLibCore (iş mantığı).</b> Web sürümündeki <code>rules.py</code> ve <code>services.py</code> dosyalarının birebir karşılığı. <code>Rules</code> saf fonksiyonlardan oluşuyor ve "şimdi" zamanı hep parametre olarak alıyor; bu sayede 14., 15. ve 16. dakika gibi sınırlar saat sabitlenerek test edilebiliyor. <code>Library</code> rezervasyon, iptal, check-in, oda yönetimi ve hesap işlemlerini yapıyor; <code>Queries</code> ekranların ihtiyaç duyduğu hesapları (boş dilim, doluluk tablosu, profil özeti) üretiyor.</li>
+  <li><b>AppStore (durum).</b> Verinin tek kopyasını, oturumdaki kullanıcıyı ve uygulama saatini tutuyor. Her değişiklik önce bir kopya üzerinde deneniyor; kural hatası olursa veri hiç değişmiyor (işlem bütünlüğü). 30 saniyede bir saat ilerliyor ve süresi geçen rezervasyonlar "Gelinmedi" olarak işaretleniyor.</li>
+  <li><b>SwiftUI ekranları.</b> Rol bazlı iki sekme yapısı: öğrenci için Odalar, Rezervasyonlarım ve Profil; görevli için Doluluk, Oda yönetimi ve Profil. Tasarım web sürümündeki "kütüphane kartı" temasını (lacivert, krem, camgöbeği, ayçiçeği) koruyor.</li>
+</ul>
+
+<h3>Veri modeli</h3>
+<table>
+  <tr><th style="width:20%">Varlık</th><th>Alanlar</th></tr>
+  <tr><td>User</td><td>id, kullanıcı adı, ad, e-posta, öğrenci no, rol (öğrenci / görevli), parola özeti, tuz, üyelik tarihi</td></tr>
+  <tr><td>Room</td><td>id, ad (benzersiz), kapasite (≥ 1), check-in kodu, aktif mi</td></tr>
+  <tr><td>Reservation</td><td>id, kullanıcı, oda, gün, başlangıç saati, süre (1–3), durum (Bekliyor / Check-in yapıldı / Gelinmedi / İptal), check-in zamanı, oluşturulma zamanı</td></tr>
+</table>
+<p>Web sürümünde çakışmayı veritabanındaki <code>(oda, gün, saat)</code> benzersizlik kısıtı engelliyordu. iOS'ta tek kullanıcılı yerel veri olduğu için aynı denetim kayıttan önce yapılıyor: "Bekliyor" ve "Check-in yapıldı" durumundaki rezervasyonların kapsadığı saatler dolu sayılıyor.</p>
+
+<h2><span class="n">4</span>İş kuralları</h2>
+<table>
+  <tr><th style="width:34%">Kural</th><th>Uygulanışı</th></tr>
+  <tr><td>Çalışma saatleri</td><td>08.00–22.00, 1 saatlik dilimler; son dilim 21.00–22.00.</td></tr>
+  <tr><td>Süre ve günlük sınır</td><td>Rezervasyon 1, 2 veya 3 saat; bir öğrencinin bir günde toplam en fazla 3 saati olabilir.</td></tr>
+  <tr><td>İleriye dönük sınır</td><td>Bugünden en fazla 7 gün sonrası (8 gün sekmesi).</td></tr>
+  <tr><td>Geçmiş dilim</td><td>Check-in penceresi kapanmış dilim seçilemez (10.20'de 10.00 alınırsa öğrenci anında ceza alırdı).</td></tr>
+  <tr><td>Check-in</td><td>Başlangıçtan sonraki ilk 15 dakika (15. dakika dahil), kapıdaki oda koduyla.</td></tr>
+  <tr><td>Gelmeme</td><td>15 dakika geçip check-in yoksa "Gelinmedi"; oda kalan süre için başkasına açılıyor.</td></tr>
+  <tr><td>Kısıt</td><td>30 gün içinde 3. gelmemede 7 gün rezervasyon yasağı. 7 gün tetikleyen gelmemenin penceresi kapandığı andan sayılıyor; en eski gelmeme 30 günü doldursa da kısıt erken kalkmıyor (ekip kararı).</td></tr>
+  <tr><td>Oda pasife alma</td><td>Başlamamış rezervasyonlar cezasız iptal ediliyor ve görevliye sayısı gösteriliyor; başlamış olanlara dokunulmuyor.</td></tr>
+  <tr><td>Oda silme</td><td>Rezervasyonu olan oda silinemiyor; pasife alınması öneriliyor.</td></tr>
+  <tr><td>Oturum</td><td>Uygulama 30 dakikadan uzun arka planda kalırsa oturum kapanıyor.</td></tr>
+</table>
+
+<h2><span class="n">5</span>Güvenlik ve gizlilik</h2>
+<ul>
+  <li>Parolalar düz metin olarak saklanmıyor: PBKDF2-HMAC-SHA256, kullanıcı başına rastgele 16 baytlık tuz, 120.000 tur.</li>
+  <li>Parola kuralları: en az 8 karakter, tamamen sayısal olamaz, çok yaygın parolalar reddediliyor, kullanıcı adına ya da e-postaya benzeyemez.</li>
+  <li>Yetki denetimi arayüzde değil iş mantığında: görevli rezervasyon yapamıyor, öğrenci oda yönetemiyor, kimse başkasının rezervasyonunu iptal edemiyor ya da onun adına check-in yapamıyor. Bunların her biri test ediliyor.</li>
+  <li>Veri dosyası iOS dosya korumasıyla yazılıyor; ağ bağlantısı kullanılmıyor, veri telefondan çıkmıyor.</li>
+  <li>Demo verisi tamamen uydurma (KVKK): gerçek kişisel veri yok.</li>
+</ul>
+
+<h2><span class="n">6</span>Test ve doğrulama</h2>
+<p>Django testleri Swift'e çevrildi ve web sürümünde olmayan birkaç durum eklendi. Testler sabit bir "şimdi" (7 Aralık 2026, İstanbul saati) ile çalışıyor.</p>
+<table>
+  <tr><th style="width:30%">Test grubu</th><th style="width:10%">Sayı</th><th>Neyi doğruluyor</th></tr>
+  <tr><td>Rezervasyon kuralları</td><td>13</td><td>Çakışma, süre ve saat sınırları, günlük 3 saat, 7 gün, geçmiş dilim, pasif oda, rol yetkisi, iptal ve iptalin dilimi boşaltması</td></tr>
+  <tr><td>Check-in ve gelmeme</td><td>9</td><td>15. dakika kabul / 16. dakika ret, erken check-in, yanlış kod, sahiplik, 14–15–16. dakika sınırları, gelmemenin dilimi boşaltması</td></tr>
+  <tr><td>Kısıt</td><td>4</td><td>3. gelmemede kısıt ve bitiş anı, en eski gelmeme 30 günü doldurunca kısıtın sürmesi, 30 güne yayılmış gelmemeler</td></tr>
+  <tr><td>Oda yönetimi</td><td>6</td><td>Yetki, benzersiz ad, zorunlu alanlar, kapasite, rezervasyonlu oda silinemez, pasife almada yalnız gelecek rezervasyonların iptali</td></tr>
+  <tr><td>Hesaplar</td><td>6</td><td>Kayıt ve parola özeti, tekrarlanan e-posta / kullanıcı adı / öğrenci no, zayıf parola, parola değiştirme, kalıcı kayıt</td></tr>
+  <tr><td>Ekran hesapları ve demo</td><td>8</td><td>Saat ızgarası, boş dilim yüzdesi, Rezervasyonlarım ayrımı, doluluk tablosu, Türkçe iyelik eki ("4 odadan 2'si dolu"), demo senaryoları</td></tr>
+  <tr><td><b>XCUITest (iPhone simülatörü)</b></td><td><b>5</b></td><td>Rezervasyon ve iptal; yanlış ve doğru kodla check-in; kısıtlı öğrencinin reddi; görevli doluluğu ve oda pasife alma; kayıt ve saat ilerletilince "Gelinmedi"</td></tr>
+</table>
+<p>Çalıştırma: <code>scripts/test.sh</code> (çekirdek, Mac'te simülatörsüz) ve <code>scripts/test.sh --ui</code> (arayüz testleri dahil).</p>
+<div class="shots">
+  <img src="../ekranlar/02-odalar.png" alt="Oda listesi">
+  <img src="../ekranlar/03-oda-secim.png" alt="Saat ızgarası ve rezervasyon">
+  <img src="../ekranlar/05-checkin-penceresi.png" alt="Check-in penceresi">
+  <img src="../ekranlar/09-doluluk.png" alt="Görevli doluluk ekranı">
+</div>
+<p style="font-size:8.8pt;color:#5d6478;margin-top:4pt">Şekil 2. Arayüz testlerinin ürettiği ekranlar: oda listesi, saat seçimi, check-in penceresi, görevli doluluk ekranı.</p>
+
+<h2><span class="n">7</span>Sunum akışı (demo senaryosu)</h2>
+<p>Demo verisi ilk açılışta yükleniyor; tüm demo hesaplarının parolası <code>demo12345</code>. Saat başına bağımlı senaryolar için Profil → <b>Demo saati</b> kullanılıyor.</p>
+<div class="step"><span class="k">1</span><div><b>Giriş ekranı.</b> Demo hesaplarını göster; görevli hesabının kayıt ekranından açılamadığını belirt.</div></div>
+<div class="step"><span class="k">2</span><div><b>elif ile rezervasyon.</b> Odalar → Sessiz Oda 1 → Yarın → boş bir saate dokun → 2 saat → Rezerve et. Rezervasyonlarım'a düştüğünü göster; bir saat daha almaya çalışıp günlük 3 saat sınırını göster.</div></div>
+<div class="step"><span class="k">3</span><div><b>ayse ile check-in.</b> Rezervasyonlarım'daki check-in kutusuna önce yanlış kod (0000), sonra doğru kod (1111). Saat başının ilk 12 dakikasında değilsen: Profil → Demo saati ile saati rezervasyonun başına getir.</div></div>
+<div class="step"><span class="k">4</span><div><b>Gelmeme.</b> Yeni bir rezervasyon al, Demo saatini +1 sa ve +15 dk ilerlet: durum "Gelinmedi" olur ve sayaç artar.</div></div>
+<div class="step"><span class="k">5</span><div><b>can ile kısıt.</b> Kırmızı kısıt uyarısı; rezervasyon denemesi bitiş tarihini gösteren hatayla reddedilir. Profil'de 3 / 3 nokta.</div></div>
+<div class="step"><span class="k">6</span><div><b>gorevli ile doluluk.</b> "4 odadan 2'si dolu", odalar şu an, saat × oda tablosu, kısıtlılar. Oda yönetimi → bir odayı pasife al → "2 gelecek rezervasyon iptal edildi" uyarısı.</div></div>
+<div class="note">Demo bitince Profil → Demo saati → <b>Sıfırla</b>. Veri bozulursa giriş ekranındaki "Yenile" demo verisini yeniden kurar.</div>
+
+<h2><span class="n">8</span>Sınırlar ve sonraki adımlar</h2>
+<ul>
+  <li><b>Tek cihaz.</b> Veri yalnız kurulu olduğu telefonda. Ortak kullanım için Django'ya bir REST API eklenip uygulama ona bağlanmalı. Çekirdek arayüzden bağımsız yazıldığı için bu değişiklik yalnız veri katmanını etkiler.</li>
+  <li><b>Bildirim yok.</b> Check-in penceresi açılınca yerel bildirim (US-16) bir sonraki adım.</li>
+  <li><b>Sabit oda kodu.</b> QR ile check-in (US-10) kamerayla kolayca eklenebilir.</li>
+  <li><b>Gerçek cihaz testi.</b> Otomatik testler simülatörde çalışıyor; gerçek iPhone'daki deneme sunum öncesinde elle yapılmalı.</li>
+</ul>
+
+</body>
+</html>

@@ -10,6 +10,25 @@ sürümündeki `reservations/rules.py` ve `services.py` dosyalarından birebir t
 |---|---|
 | <img src="ekranlar/02-odalar.png" width="220"> <img src="ekranlar/03-oda-secim.png" width="220"> <img src="ekranlar/05-checkin-penceresi.png" width="220"> | <img src="ekranlar/09-doluluk.png" width="220"> <img src="ekranlar/10-doluluk-tablo.png" width="220"> <img src="ekranlar/12-oda-yonetimi.png" width="220"> |
 
+**Sunum için:** [teknik rapor (PDF)](docs/ReservLib-iOS-Teknik-Rapor.pdf) · [iş akışı şeması](docs/workflow-tr.png)
+
+![İş akışı](docs/workflow-tr.png)
+
+## Teknoloji yığını
+
+| Katman | Teknoloji |
+|---|---|
+| Dil | Swift 6 derleyicisi (dil kipi 5) |
+| Arayüz | SwiftUI (`NavigationStack`, `TabView`, `LazyVGrid`) |
+| Durum | Observation (`@Observable`), tek durum kaynağı `AppStore` |
+| İş mantığı | Swift Package `ReservLibCore` (arayüzden bağımsız, `swift test`) |
+| Kalıcı veri | `Codable` + JSON, Application Support, iOS dosya koruması |
+| Parola | CommonCrypto PBKDF2-HMAC-SHA256, rastgele tuz, 120.000 tur |
+| Test | XCTest (46 birim), XCUITest (5 uçtan uca) |
+| Proje | XcodeGen (`project.yml`), Xcode 27, iOS 17+ |
+
+Üçüncü taraf bağımlılık yok.
+
 ## Özellikler
 
 - **Öğrenci:** kayıt ve giriş; oda listesi (bugün kalan boş dilim), 8 günlük gün sekmeleri ve saat ızgarası, 1–3 saatlik

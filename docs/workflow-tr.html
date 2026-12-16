@@ -1,0 +1,71 @@
+<!DOCTYPE html><html lang="tr"><head><meta charset="utf-8"><style>
+*{box-sizing:border-box;margin:0}
+body{width:1800px;background:#f8f3e9;font-family:-apple-system,"SF Pro Text","Helvetica Neue",sans-serif;color:#1c2541;padding:56px 64px 48px}
+h1{font:700 46px/1.1 "New York","Iowan Old Style",Georgia,serif;letter-spacing:-.5px}
+.sub{font-size:20px;color:#5d6478;margin-top:10px}
+.spines{display:flex;gap:5px;align-items:flex-end;float:right;margin-top:-6px;border-bottom:4px solid #1c2541;padding:0 6px}
+.spines i{display:block;width:17px;border-radius:4px 4px 0 0}
+h2{font:600 15px/1 -apple-system,sans-serif;letter-spacing:2.4px;text-transform:uppercase;color:#0f766e;margin:46px 0 18px}
+.row{display:flex;align-items:stretch;gap:0}
+.box{background:#fff;border:1.5px solid #e4dccb;border-radius:16px;padding:18px 20px;box-shadow:0 8px 22px -14px rgba(28,37,65,.35)}
+.box b{display:block;font:700 22px/1.2 "New York",Georgia,serif}
+.box .k{display:inline-block;font-size:13px;font-weight:600;color:#7a5200;background:#fdf0d3;border-radius:99px;padding:2px 9px;margin-top:6px}
+.box ul{list-style:none;padding:0;margin-top:12px}
+.box li{font-size:15.5px;color:#3a4566;padding:4px 0 4px 16px;position:relative}
+.box li:before{content:"";position:absolute;left:0;top:11px;width:7px;height:7px;border-radius:50%;background:#f4a926}
+.web{background:#efe7d6;border-style:dashed}
+.core{border:2.5px solid #0f766e;background:#fff}
+.core b{color:#0f766e}
+.ink{background:#1c2541;border-color:#1c2541;color:#fff}.ink b{color:#fff}.ink li{color:#d9deea}
+.arrow{display:flex;flex-direction:column;align-items:center;justify-content:center;min-width:96px;padding:0 6px;color:#5d6478;font-size:13.5px;text-align:center}
+.arrow svg{margin:4px 0}
+.under{display:flex;gap:18px;margin-top:16px}
+.mini{flex:1;background:#fff;border:1.5px solid #e4dccb;border-radius:14px;padding:14px 18px;font-size:15px;color:#3a4566}
+.mini b{font:700 18px "New York",Georgia,serif;color:#1c2541;margin-right:8px}
+.life{display:grid;grid-template-columns:auto auto auto auto auto auto auto 1fr;align-items:center}
+.arch{display:grid;grid-template-columns:1fr 132px 1.3fr 84px 1.05fr 84px 1.15fr;row-gap:16px;align-items:stretch}
+.arch .arrow{min-width:0}
+.step{background:#fff;border:1.5px solid #e4dccb;border-radius:14px;padding:14px 16px;width:172px}
+.step b{display:block;font:700 20px "New York",Georgia,serif}
+.step span{font-size:14px;color:#5d6478}
+.state{border-radius:99px;padding:14px 26px;font-weight:700;font-size:19px;white-space:nowrap;border:2px solid}
+.pend{background:#fdf0d3;border-color:#f4a926;color:#7a5200}
+.ok{background:#d6f1ec;border-color:#0f766e;color:#0b5f58}
+.bad{background:#fde4e6;border-color:#b4233a;color:#b4233a}
+.ban{background:#b4233a;border-color:#b4233a;color:#fff}
+.cx{background:#efece6;border-color:#c8c2b6;color:#6b6a66}
+.branches{display:flex;flex-direction:column;gap:22px;padding-left:8px;border-left:3px solid #1c2541;margin-left:4px}
+.br{display:flex;align-items:center;gap:12px}
+.lab{font-size:14.5px;color:#3a4566;background:#fff;border:1px solid #e4dccb;border-radius:8px;padding:6px 10px;white-space:nowrap}
+.foot{margin-top:34px;font-size:16px;color:#5d6478;border-top:1.5px solid #e4dccb;padding-top:16px}
+</style></head><body>
+<div class="spines"><i style="height:34px;background:#0f766e"></i><i style="height:44px;background:#e85d4a"></i><i style="height:30px;background:#f4a926"></i><i style="height:48px;background:#3d5a98"></i><i style="height:38px;background:#7b4fa0"></i></div>
+<h1>ReservLib iOS · iş akışı</h1><p class="sub">Django web uygulamasının kuralları Swift paketine taşındı; arayüz SwiftUI, veri telefonda.</p>
+
+<h2>Mimari</h2>
+<div class="arch">
+ <div class="box web"><b>Django web uygulaması</b><ul><li>rules.py · iş kuralları</li><li>services.py · işlemler</li><li>Django testleri</li></ul></div>
+ <div class="arrow"><svg width="70" height="16" viewBox="0 0 70 16"><path d="M2 8h58" stroke="#1c2541" stroke-width="2.5"/><path d="M58 2l9 6-9 6z" fill="#1c2541"/></svg>kurallar birebir taşındı</div>
+ <div class="box core"><b>ReservLibCore</b><span class="k">Swift Package</span><ul><li>Rules · saf kural fonksiyonları</li><li>Library · rezervasyon, check-in, oda, hesap</li><li>Queries · ekran hesapları</li><li>Password · PBKDF2-SHA256</li></ul></div>
+ <div class="arrow"><svg width="70" height="16" viewBox="0 0 70 16"><path d="M2 8h58" stroke="#1c2541" stroke-width="2.5"/><path d="M58 2l9 6-9 6z" fill="#1c2541"/></svg></div>
+ <div class="box"><b>AppStore</b><span class="k">@Observable</span><ul><li>oturum (30 dk boşta kapanır)</li><li>uygulama saati + demo saati</li><li>bildirim şeridi</li></ul></div>
+ <div class="arrow"><svg width="70" height="16" viewBox="0 0 70 16"><path d="M2 8h58" stroke="#1c2541" stroke-width="2.5"/><path d="M58 2l9 6-9 6z" fill="#1c2541"/></svg></div>
+ <div class="box ink"><b>SwiftUI ekranları</b><ul><li>Öğrenci: Odalar · Oda · Rezervasyonlarım · Profil</li><li>Görevli: Doluluk · Oda yönetimi · Profil</li></ul></div>
+ <div style="grid-column:3" class="mini"><b>library.json</b>Application Support · dosya koruması</div>
+ <div style="grid-column:5 / span 3" class="mini"><b>Testler</b>XCTest · 46 çekirdek testi · XCUITest · 5 uçtan uca akış</div>
+</div>
+
+<h2>Rezervasyon yaşam döngüsü</h2>
+<div class="life">
+ <div class="step"><b>Oda seç</b><span>bugün kalan boş dilim</span></div><div class="arrow" style="min-width:48px"><svg width="34" height="16" viewBox="0 0 34 16"><path d="M0 8h24" stroke="#1c2541" stroke-width="2.5"/><path d="M22 2l9 6-9 6z" fill="#1c2541"/></svg></div>
+ <div class="step"><b>Gün ve saat</b><span>8 gün · 08.00–22.00</span></div><div class="arrow" style="min-width:48px"><svg width="34" height="16" viewBox="0 0 34 16"><path d="M0 8h24" stroke="#1c2541" stroke-width="2.5"/><path d="M22 2l9 6-9 6z" fill="#1c2541"/></svg></div>
+ <div class="step"><b>Rezerve et</b><span>günde ≤ 3 saat · çakışma yok</span></div><div class="arrow" style="min-width:48px"><svg width="34" height="16" viewBox="0 0 34 16"><path d="M0 8h24" stroke="#1c2541" stroke-width="2.5"/><path d="M22 2l9 6-9 6z" fill="#1c2541"/></svg></div>
+ <div class="state pend">Bekliyor</div>
+ <div class="branches" style="margin-left:26px">
+  <div class="br"><svg width="34" height="16" viewBox="0 0 34 16"><path d="M0 8h24" stroke="#1c2541" stroke-width="2.5"/><path d="M22 2l9 6-9 6z" fill="#1c2541"/></svg><span class="lab">ilk 15 dk içinde oda kodu</span><svg width="34" height="16" viewBox="0 0 34 16"><path d="M0 8h24" stroke="#1c2541" stroke-width="2.5"/><path d="M22 2l9 6-9 6z" fill="#1c2541"/></svg><span class="state ok">Check-in yapıldı</span></div>
+  <div class="br"><svg width="34" height="16" viewBox="0 0 34 16"><path d="M0 8h24" stroke="#1c2541" stroke-width="2.5"/><path d="M22 2l9 6-9 6z" fill="#1c2541"/></svg><span class="lab">15 dk geçti</span><svg width="34" height="16" viewBox="0 0 34 16"><path d="M0 8h24" stroke="#1c2541" stroke-width="2.5"/><path d="M22 2l9 6-9 6z" fill="#1c2541"/></svg><span class="state bad">Gelinmedi</span><svg width="34" height="16" viewBox="0 0 34 16"><path d="M0 8h24" stroke="#1c2541" stroke-width="2.5"/><path d="M22 2l9 6-9 6z" fill="#1c2541"/></svg><span class="lab">30 günde 3. kez</span><svg width="34" height="16" viewBox="0 0 34 16"><path d="M0 8h24" stroke="#1c2541" stroke-width="2.5"/><path d="M22 2l9 6-9 6z" fill="#1c2541"/></svg><span class="state ban">7 gün kısıt</span></div>
+  <div class="br"><svg width="34" height="16" viewBox="0 0 34 16"><path d="M0 8h24" stroke="#1c2541" stroke-width="2.5"/><path d="M22 2l9 6-9 6z" fill="#1c2541"/></svg><span class="lab">başlamadan iptal · oda pasife alındı</span><svg width="34" height="16" viewBox="0 0 34 16"><path d="M0 8h24" stroke="#1c2541" stroke-width="2.5"/><path d="M22 2l9 6-9 6z" fill="#1c2541"/></svg><span class="state cx">İptal</span><span class="lab" style="border:0;background:none;color:#5d6478">ceza yok</span></div>
+ </div>
+</div>
+<p class="foot">Görevli ekranı açıldıkça gelmeyenler işaretlenir, oda boşalır ve doluluk tablosu güncellenir.</p>
+</body></html>
